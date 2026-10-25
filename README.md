@@ -121,20 +121,6 @@ The first boot takes 3–5 minutes. Don't interrupt it.
 
 ---
 
-## Play Integrity
-
-DerpFest's own spoofing gets in the way of the Play Integrity setup. Turn it off first:
-
-1. Open **Settings** and search for **Spoofing**.
-2. Turn **off** **Google Play Integrity spoof**.
-
-<img src="images/turn-off-spoofing.jpg" alt="Spoofing page with Google Play Integrity spoof turned off" width="300">
-
-3. Then follow the Play Integrity guide in the Redwood ROMs group:
-   [t.me/redwoodroms/100380/210781](https://t.me/redwoodroms/100380/210781).
-
----
-
 ## Updating to a newer build
 
 Updates of this ROM don't need a data format, and you keep your apps and files.
@@ -157,8 +143,6 @@ Updates of this ROM don't need a data format, and you keep your apps and files.
 
 - **64-bit only:** the ROM runs a 64-bit only zygote to save RAM. Apps that ship only 32-bit code
   won't open. Almost every Play Store app is 64-bit.
-- **Play Integrity:** the ROM passes basic checks. Strong integrity needs your own keybox, which
-  the ROM doesn't include.
 - **Banking or DRM apps** may notice the unlocked bootloader or root. Hide root from them in the
   KernelSU-Next manager.
 
