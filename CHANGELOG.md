@@ -1,5 +1,55 @@
 # Changelog
 
+## 25 October 2026
+
+**First official DerpFest build for redwood since DerpFest 14 (19 August 2024).** Redwood is
+officially maintained again, by Ravarage ([@Ravarage](https://t.me/Ravarage)).
+
+### Coming from the last official build (DerpFest 14, Android 14)
+
+- **Clean flash required:** DerpFest 17 is signed with different keys, so format data once
+  (see the install guide). Updates after that arrive over the air
+- Android 17 (DerpFest 17) instead of Android 14, security patch 1 October 2026 instead of August 2024
+- New device and vendor trees, based on Redwood-AOSP:
+  [android_device_xiaomi_redwood](https://github.com/ravarage/android_device_xiaomi_redwood/commits/seventeen)
+  and [android_vendor_xiaomi_redwood](https://github.com/ravarage/android_vendor_xiaomi_redwood/commits/seventeen)
+- Needs firmware Global HyperOS 2 `OS2.0.17.0.UMSMIXM`
+- Vajra 4.1 kernel (Linux 5.4.302) with KernelSU-Next and SuSFS
+- Adreno v863.1 graphics drivers (Vulkan 1.3, OpenGL ES, OpenCL), UI and SurfaceFlinger on SkiaVK
+- zram with zstd, BBR, 64-bit only zygote (apps that ship only 32-bit code won't install)
+- MIUI Camera, ViPER4AndroidFX, call recorder (BCR), "Hey Google" on the audio DSP
+- Everything since the first DerpFest 17 build is listed in the 16 and 17 October entries below
+
+### Source
+
+- DerpFest 17, based on Android 17 (`CP2A.260605.016`)
+- Android security patch: **1 October 2026**
+- Build type: `user`, **Official**, signed with private keys
+- DerpFest changes since 17 October:
+  - Lyrics: on-device translation, word-timed Apple Music lyrics, lyrics in the island
+  - Status bar theme cards, battery state colours in the status bar and Quick Settings
+  - Now Playing: artwork for online matches, lockscreen switches, fewer false hides
+  - RichTap vibration support, Settings fixes (face enrolment, eSIM, NFC payment)
+  - Aperture camera: QHD video
+  - New WebView, PUI icon pack, updated translations
+  - Play Integrity: keybox import accepts more keybox types, shows the active fingerprint
+
+### Device
+
+**Updates**
+- Updates now come from DerpFest's official update list
+- Builds from 16 to 24 October get this build as a normal update, no data wipe
+
+**System**
+- Quieter Adreno driver logs
+- Fixed the eSE (secure element) permission file location
+
+**Kernel**
+- Vajra 4.1, plus a fix so keystore can use keys from KernelSU-Next (needed by TEESimulator)
+
+**Apps**
+- Vibe Player 0.9.0
+
 ## 17 October 2026
 
 ### Source

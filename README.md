@@ -20,7 +20,7 @@ This guide takes you from an unlocked phone to DerpFest 17, step by step.
 
   | File | What it is |
   |---|---|
-  | `DerpFest-v17-20261017-redwood-Community-Stable.zip` | The ROM |
+  | `DerpFest-v17-20261025-redwood-Official-Stable.zip` | The ROM |
   | `boot.img` | Kernel (Vajra 4.0 with KernelSU-Next) |
   | `vendor_boot.img` | Recovery and vendor ramdisk |
   | `dtbo.img` | Device tree overlay |
@@ -35,16 +35,16 @@ Make sure the zip downloaded completely:
 
 ```
 # Linux / macOS
-sha256sum DerpFest-v17-20261017-redwood-Community-Stable.zip
+sha256sum DerpFest-v17-20261025-redwood-Official-Stable.zip
 
 # Windows (PowerShell)
-Get-FileHash DerpFest-v17-20261017-redwood-Community-Stable.zip
+Get-FileHash DerpFest-v17-20261025-redwood-Official-Stable.zip
 ```
 
 It must print:
 
 ```
-7e1d394cf3ff0e8bcc1d31e173242cc047183a1152ffb33dc1c4278d45c04c87
+a79b10ff7c8946e8c38b84c6dc3f7e3acbb667bd52835971f2b596be2e34d45e
 ```
 
 If it doesn't match, download the zip again.
@@ -97,7 +97,7 @@ In the recovery (use the volume keys to move, the power key to select, or tap th
 2. On the PC, run:
 
    ```
-   adb sideload DerpFest-v17-20261017-redwood-Community-Stable.zip
+   adb sideload DerpFest-v17-20261025-redwood-Official-Stable.zip
    ```
 
 3. Wait until it finishes, which takes several minutes.
