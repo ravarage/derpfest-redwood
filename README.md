@@ -7,6 +7,23 @@ This guide takes you from an unlocked phone to DerpFest 17, step by step.
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="images/screenshots/home.jpg" width="240" alt="Home screen"><br><sub>Home screen</sub></td>
+    <td align="center"><img src="images/screenshots/quick-settings.jpg" width="240" alt="Quick Settings"><br><sub>Quick Settings</sub></td>
+    <td align="center"><img src="images/screenshots/app-drawer.jpg" width="240" alt="App drawer"><br><sub>App drawer</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="images/screenshots/settings.jpg" width="240" alt="Settings"><br><sub>Settings</sub></td>
+    <td align="center"><img src="images/screenshots/derpfest-customizations.jpg" width="240" alt="DerpFest Customizations"><br><sub>DerpFest Customizations</sub></td>
+    <td align="center"><img src="images/screenshots/lock-screen-settings.jpg" width="240" alt="Lock screen settings"><br><sub>Lock screen settings</sub></td>
+  </tr>
+</table>
+
+---
+
 ## What you need
 
 - **Phone:** POCO X5 Pro 5G / Redmi Note 12 Pro Speed (codename **redwood**), charged to at least 50%
